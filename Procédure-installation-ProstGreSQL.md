@@ -36,4 +36,8 @@ Maintenant que l'on a cloné l'environnement, on lance l'installation de postgre
 
 `pip install pgadmin4-1.4-py2.py3-none-any.whl`
 
+Comme pgAdmin4 à besoin du fichier "config.py" pour fonctionner on va donc le coller dans "config_local.py" :
+
+`cp ./venv/lib/python2.7/site-packages/pgadmin4/config.py \
+./venv/lib/python2.7/site-packages/pgadmin4/config_local.py`
 

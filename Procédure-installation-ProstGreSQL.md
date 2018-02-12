@@ -3,5 +3,13 @@ La procédure d'installation décrite ci-dessous à été testé sur un PC tourn
 # Mise à jour Finger
 
 `sudo apt-add-repository main`
+
 `sudo apt-get update`
+
 `sudo apt-get install finger`
+
+# Installation du serveur PostgreSQL
+
+On installe postgreSQL : 
+
+`sudo apt-get install postgresql postgresql-contrib`

@@ -34,4 +34,6 @@ Maintenant que l'on a cloné l'environnement, on lance l'installation de postgre
 
 `wget https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v2.0/pip/pgadmin4-2.0-py2.py3-none-any.whl`
 
+`pip install pgadmin4-1.4-py2.py3-none-any.whl`
+
 

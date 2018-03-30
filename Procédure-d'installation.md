@@ -6,6 +6,7 @@ Passer en root
 `su - root`
 
 `apt update`
+
 `apt upgrade`
 
 Nous installons ensuite la derniére version de Postgre 
@@ -33,7 +34,11 @@ Si ce n'est pas le cas, passer en root
 
 Nous allons créer un "Virtual environment" : 
 `apt-get install virtualenv python-pip libpq-dev`
+
+
 `cd`
+
+
 `virtualenv pgadmin4`
 
 Maintenant nous allons activer pgadmin4 : 

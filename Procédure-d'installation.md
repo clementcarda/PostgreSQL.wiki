@@ -42,6 +42,7 @@ Nous allons créer un "Virtual environment" :
 `virtualenv pgadmin4`
 
 Maintenant nous allons activer pgadmin4 : 
+ 
 `cd pgadmin4`
 
 `source bin/activate`

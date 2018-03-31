@@ -55,8 +55,9 @@ Puis installons pgadmin4 :
 
 On l'active : 
 
-`cd ~/pgadmin4
-source bin/activate`
+`cd ~/pgadmin4/`
+
+`source bin/activate`
 
 
 On l'exécute : 

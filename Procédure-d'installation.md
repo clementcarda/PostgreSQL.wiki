@@ -42,8 +42,9 @@ Nous allons créer un "Virtual environment" :
 `virtualenv pgadmin4`
 
 Maintenant nous allons activer pgadmin4 : 
-`cd pgadmin4
-source bin/activate`
+`cd pgadmin4`
+
+`source bin/activate`
 
 Télécharger pgadmin4: 
 `wget https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v1.4/pip/pgadmin4-1.4-py2.py3-none-any.whl`

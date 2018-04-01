@@ -7,6 +7,8 @@ Seul psycopg2 peut necessité une commande spéciale :
 
 `virtualenv -p /usr/bin/python3 test_env
 source test_env/bin/activate
+
 pip install psycopg2
+
 pip3 install psycopg2`
 

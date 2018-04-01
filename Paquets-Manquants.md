@@ -5,10 +5,11 @@ Le plus souvent l'erreur peut être résolu en utilisant :
 
 Seul psycopg2 peut necessité une commande spéciale : 
 
-`virtualenv -p /usr/bin/python3 test_env
-source test_env/bin/activate
+`virtualenv -p /usr/bin/python3 test_env`
 
-pip install psycopg2
+`source test_env/bin/activate`
 
-pip3 install psycopg2`
+`pip install psycopg2`
+
+`pip3 install psycopg2`
 
